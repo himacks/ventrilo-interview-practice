@@ -12,9 +12,9 @@ A chat app skeleton built with React + TypeScript + Vite. The layout and navigat
 ```bash
 # 1. Clone the repo
 git clone <repo-url>
-cd ventrilo-interview-practice
 
-# 2. Install dependencies
+# 2. CD into repo and install dependencies
+cd <local-repo-path>
 npm install
 
 # 3. Start the dev server
