@@ -26,6 +26,7 @@ dist-ssr
 # Interviewer-only materials
 EVALUATION_GUIDE.md
 QA.md
+interview-flow.md
 
 # Environment
 .env

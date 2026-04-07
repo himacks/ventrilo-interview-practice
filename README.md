@@ -12,7 +12,7 @@ A chat app skeleton built with React + TypeScript + Vite. The layout and navigat
 ```bash
 # 1. Clone the repo
 git clone <repo-url>
-cd intern-react-app
+cd ventrilo-interview-practice
 
 # 2. Install dependencies
 npm install
